@@ -24,10 +24,10 @@ state until the datalogger again issues the wakeup sequence.
 
 **Data Frame Format:**	
 10 bits per data frame
-*1 start bit
-*7 data bits (least significant bit first)
-*1 even parity bit
-*1 stop bit
+* 1 start bit
+* 7 data bits (least significant bit first)
+* 1 even parity bit
+* 1 stop bit
 
 **Data Line:**
 SDI-12 communication uses a single bi-directional data line with three-state, inverse logic.			
