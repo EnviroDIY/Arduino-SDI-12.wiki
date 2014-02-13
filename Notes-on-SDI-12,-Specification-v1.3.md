@@ -19,17 +19,17 @@ state until the datalogger again issues the wakeup sequence.
 * 1 12v power line (9.6v - 16v)
 * 1 ground line 
 
-**Baud Rate: 	**	
+**Baud Rate:**	
 1200 bits per second
 
 **Data Frame Format:**	
-_10 bits per data frame 		_
-_1 start bit_
-_7 data bits (least significant bit first)_
-_1 even parity bit_
-_1 stop bit	_
+10 bits per data frame
+*1 start bit
+*7 data bits (least significant bit first)
+*1 even parity bit
+*1 stop bit
 
-**Data Line: **
+**Data Line:**
 SDI-12 communication uses a single bi-directional data line with three-state, inverse logic.			
 			
 LINE CONDITION	|  BINARY STATE | VOLTAGE RANGE	
