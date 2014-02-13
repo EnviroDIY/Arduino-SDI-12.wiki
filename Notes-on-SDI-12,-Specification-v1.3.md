@@ -1,4 +1,3 @@
-
 SDI-12 is a communications protocol that uses a single data wire to
 communicate with up to 62 uniquely addressed sensors. So long as each
 sensor supports SDI-12, mixed sensor types can appear on the same data
@@ -15,21 +14,23 @@ responsible for responding to the command. Sensors should ignore
 commands that were not issued to them, and should return to a sleep
 state until the datalogger again issues the wakeup sequence. 
 
-Physical Connections:	1 data line (0v - 5.5v)
-			1 12v power line (9.6v - 16v)
-			1 ground line 
+**Physical Connections:**	
+* 1 data line (0v - 5.5v)
+* 1 12v power line (9.6v - 16v)
+* 1 ground line 
 
-Baud Rate: 		1200 bits per second
+**Baud Rate: 	**	
+1200 bits per second
 
-Data Frame Format:	10 bits per data frame 		
-				1 start bit
-				7 data bits (least significant bit first)
-				1 even parity bit
-				1 stop bit	
+**Data Frame Format:**	
+_10 bits per data frame 		_
+_1 start bit_
+_7 data bits (least significant bit first)_
+_1 even parity bit_
+_1 stop bit	_
 
-Data Line: 		SDI-12 communication uses a single
-				bi-directional data line 
-				with three-state, inverse logic.			
+**Data Line: **
+SDI-12 communication uses a single bi-directional data line with three-state, inverse logic.			
 			
 LINE CONDITION	|  BINARY STATE | VOLTAGE RANGE	
 -----------------------------------------------
