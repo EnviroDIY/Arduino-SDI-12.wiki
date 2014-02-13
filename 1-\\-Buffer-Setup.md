@@ -17,7 +17,6 @@ addresses.
 buffer head. (unsigned 8-bit integer, can map from 0-255) 1.4 - Index to
 buffer tail. (unsigned 8-bit integer, can map from 0-255)
 
-*/
 
      // See section 0.			// 1.1 - max buffer size
      char _rxBuffer[_BUFFER_SIZE]; 	// 1.2 - buff for incoming
