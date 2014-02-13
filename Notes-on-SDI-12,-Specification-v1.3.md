@@ -34,8 +34,8 @@ SDI-12 communication uses a single bi-directional data line with three-state, in
 			
     LINE CONDITION	|  BINARY STATE | VOLTAGE RANGE	
     -----------------------------------------------
-    marking				1			-0.5 to 1.0 volts
-    spacing				0			3.5 to 5.5 volts
+    marking				1		-0.5 to 1.0 volts
+    spacing				0		3.5 to 5.5 volts
     transition			undefined		1.0 to 3.5 volts
    			
           _____       _____	      _____       _____       _____     spacing
