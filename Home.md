@@ -1,4 +1,4 @@
-Welcome to the Arduino-SDI-12 wiki!
+Welcome to the SDI-12 wiki!
 
 ### Documentation:
 #### Example Usage
