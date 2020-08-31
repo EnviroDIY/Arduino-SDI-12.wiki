@@ -1,3 +1,8 @@
+# Deprecated!
+
+**This wiki has been deprecated!**
+For documenation and examples, please visit https://envirodiy.github.io/Arduino-SDI-12/index.html.
+
 Welcome to the SDI-12 wiki!
 
 ### Documentation:
