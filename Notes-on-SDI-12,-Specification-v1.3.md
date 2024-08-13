@@ -17,9 +17,11 @@ Sensors should ignore commands that were not issued to them, and should return t
 * 1 ground line
 
 **Baud Rate:**
+
 1200 bits per second
 
 **Data Frame Format:**
+
 10 bits per data frame
 
 * 1 start bit
