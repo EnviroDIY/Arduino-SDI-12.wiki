@@ -1,15 +1,15 @@
 # Deprecated
 
 **This wiki has been deprecated!**
-For documenation and examples, please visit <https://envirodiy.github.io/Arduino-SDI-12/index.html>.
+For documentation and examples, please visit <https://envirodiy.github.io/Arduino-SDI-12/index.html>.
 
 Welcome to the SDI-12 wiki!
 
-### Documentation
+## Documentation
 
-#### Example Usage
+### Example Usage
 
-#### Implementation
+### Implementation
 
 * [1. Buffer Setup](https://github.com/StroudCenter/Arduino-SDI-12/wiki/1.-Buffer-Setup)
 * [2a. Data Line States](https://github.com/StroudCenter/Arduino-SDI-12/wiki/2a.-Data-Line-States)
@@ -20,4 +20,4 @@ Welcome to the SDI-12 wiki!
 * [6. Using more than one SDI 12 object.](https://github.com/StroudCenter/Arduino-SDI-12/wiki/6.-Using-more-than-one-SDI-12-object.)
 * [7. Interrupt Service Routine](https://github.com/StroudCenter/Arduino-SDI-12/wiki/7.-Interrupt-Service-Routine)
 
-#### [About the SDI-12 Specification](https://github.com/StroudCenter/Arduino-SDI-12/wiki/Notes-on-SDI-12,-Specification-v1.3)
+### [About the SDI-12 Specification](https://github.com/StroudCenter/Arduino-SDI-12/wiki/Notes-on-SDI-12,-Specification-v1.3)

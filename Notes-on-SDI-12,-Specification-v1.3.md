@@ -8,7 +8,7 @@ Only the data logger can initiate communications on the data bus.
 It does so by pulling the data line into a 5v state for at least 12 milliseconds to wake up all the sensors, before returning the line into a 0v state for 8 milliseconds announce an outgoing command.
 The command contains both the action to be taken, and the address of the device who should respond.
 If there is a sensor on the bus with that address, it is responsible for responding to the command.
-Sensors should ignore commands that were not issued to them, and should return to a sleep state until the data logger again issues the wakeup sequence.
+Sensors should ignore commands that were not issued to them, and should return to a sleep state until the data logger again issues the wake up sequence.
 
 **Physical Connections:**
 
